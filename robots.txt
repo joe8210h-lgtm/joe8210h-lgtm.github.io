@@ -121,3 +121,4 @@ Disallow: /totsuru-nara-shinsen-gacha/tools.html
 Disallow: /totsuru-nara-shinsen-gacha/samples.html
 
 Sitemap: https://joe8210h-lgtm.github.io/totsuru-nara-shinsen-gacha/sitemap.xml
+Sitemap: https://joe8210h-lgtm.github.io/sitemap.xml
